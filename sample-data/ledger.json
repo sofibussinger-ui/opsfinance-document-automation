@@ -1,0 +1,5 @@
+[
+  { "doc_id": "seed-0001", "supplier": "Alder Packaging Co.", "invoice_number": "INV-2041", "invoice_date": "2026-11-12", "due_date": "2026-12-12", "currency": "USD", "subtotal": "1950.00", "tax": "156.00", "total": "2106.00", "category": "Packaging", "status": "approved" },
+  { "doc_id": "seed-0002", "supplier": "Brightline Freight", "invoice_number": "FR-5530", "invoice_date": "2026-12-01", "due_date": "2026-12-16", "currency": "USD", "subtotal": "860.00", "tax": "0.00", "total": "860.00", "category": "Freight", "status": "approved" },
+  { "doc_id": "seed-0003", "supplier": "Harbor Power and Light", "invoice_number": "UT-8821", "invoice_date": "2026-12-05", "due_date": "2027-01-04", "currency": "USD", "subtotal": "412.35", "tax": "0.00", "total": "412.35", "category": "Utilities", "status": "approved" }
+]

@@ -1,0 +1,13 @@
+{
+  "name": "opsfinance-document-automation",
+  "version": "1.0.0",
+  "description": "n8n workflow that reads supplier invoices, cross-checks the extraction, validates amounts and duplicates, registers expenses and routes exceptions to a person.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-workflow.js && node scripts/build-demo.js",
+    "test": "node --test test/*.test.js",
+    "mock": "node mock/llm-mock.js",
+    "test:integration": "bash scripts/run-integration.sh"
+  }
+}

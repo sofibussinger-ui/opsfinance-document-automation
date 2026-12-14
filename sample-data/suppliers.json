@@ -1,0 +1,6 @@
+[
+  { "name": "Alder Packaging Co.", "aliases": [], "default_category": "Packaging" },
+  { "name": "Brightline Freight", "aliases": [], "default_category": "Freight" },
+  { "name": "Corbel Industrial Supply", "aliases": [], "default_category": "Equipment and maintenance" },
+  { "name": "Harbor Power and Light", "aliases": ["Harbor Power & Light"], "default_category": "Utilities" }
+]
